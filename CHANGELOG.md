@@ -6,6 +6,13 @@ All notable changes to `phil/podcast-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-29
+
+### Fixed
+
+- The pages have no inline `<style>` any more, which a strict content security policy refused: their width, their margins
+  and the break of a long address come from `public/podcast.css`, which `assets:install` publishes.
+
 ## 0.1.0-alpha - 2026-12-26
 
 ### Added
